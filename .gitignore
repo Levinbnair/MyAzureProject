@@ -1,0 +1,12 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+crash.log
+
+# Kubernetes
+*.crt
+*.key
+
+# Local files
+.env
